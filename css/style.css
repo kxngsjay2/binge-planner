@@ -1,0 +1,84 @@
+:root {
+    --accent: #5b3cc4;
+    --accent-dark: #47309a;
+    --bg: #f4f5f9;
+}
+
+body {
+    background-color: var(--bg);
+    color: #222;
+}
+
+.site-header {
+    background-color: var(--accent);
+    color: #fff;
+}
+
+.btn-accent {
+    background-color: var(--accent);
+    color: #fff;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    background-color: var(--accent-dark);
+    color: #fff;
+}
+
+.result-btn {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    text-align: left;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+.result-btn:hover {
+    border-color: var(--accent);
+}
+
+.result-btn img {
+    width: 60px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.result-title {
+    display: block;
+    font-weight: 600;
+}
+
+.result-meta {
+    display: block;
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+.summary {
+    background-color: #efeafd;
+}
+
+#seasonChart {
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+/* clear focus ring for keyboard users */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+h2:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}

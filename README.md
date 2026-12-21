@@ -5,7 +5,7 @@ A simple web app for viewers who want to plan a binge-watch. Search for a TV sho
 **Author:** Jabulani Jackson (2401010288)
 **Course:** CS318 Dynamic Websites & Applications – Assignment 3 (VTDI)
 
-- **Live site:** _add Netlify link_
+- **Live site:** https://binge-planner-jabulani.netlify.app
 - **Repository:** https://github.com/kxngsjay2/binge-planner
 
 ## Features
